@@ -1,7 +1,7 @@
 {
   "name": "royalty-payout-agent",
   "version": "1.0.0",
-  "description": "A learning project: an AI agent that pays artist royalties in testnet USDC, inside rules a human sets.",
+  "description": "A learning project: an agent that pays artist royalties in testnet USDC, inside rules a human sets.",
   "private": true,
   "license": "MIT",
   "engines": { "node": ">=20.6" },

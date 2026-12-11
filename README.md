@@ -1,6 +1,10 @@
-# Royalty Payout Agent
+# Teaching an agent to process payments
 
-I wanted to know what it really takes to let an AI agent move money. So I built one.
+<img src="docs/infographic.png" alt="How the royalty payout agent works" width="480">
+
+**In one line:** a payout agent pays music royalties in USDC on its own, but only inside four rules a human sets. Anything unusual waits for a person to approve.
+
+I wanted to know what it really takes to let an agent move money. So I built one.
 
 This is a personal learning project. It's a payout wallet for a made-up indie music label. An agent reads the month's royalty report and pays artists in USDC, but only inside rules the label sets. Anything unusual waits for a human.
 
@@ -57,9 +61,9 @@ Then Sasha reviews the queue and approves what she's comfortable with.
 - Tax forms for international artists
 - Rules enforced at the wallet level, not just in the app
 
-## How it's built
+## The files
 
-Plain Node.js scripts on Circle's [Developer-Controlled Wallets](https://developers.circle.com/) SDK, on the Arc testnet.
+Plain Node.js scripts on Circle's [Developer-Controlled Wallets](https://developers.circle.com/) SDK.
 
 | File | What it does |
 |------|--------------|
@@ -69,6 +73,13 @@ Plain Node.js scripts on Circle's [Developer-Controlled Wallets](https://develop
 | `send-payout.js` | Sends one payout and watches it settle |
 | `agent.js` | The agent: checks each payout against the rules, then sends, holds, or blocks |
 | `export-showcase.js` | Exports public transaction data (already visible on-chain) to JSON |
+
+## Tech stack
+
+- **Node.js** (plain JavaScript, no framework)
+- **Circle Developer-Controlled Wallets SDK** for wallets and transfers
+- **USDC** stablecoin on the **Arc testnet**
+- Simple JSON files for the payout ledger and the approval queue
 
 ## Run it yourself
 
