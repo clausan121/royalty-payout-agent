@@ -1,0 +1,20 @@
+{
+  "name": "royalty-payout-agent",
+  "version": "1.0.0",
+  "description": "A learning project: an AI agent that pays artist royalties in testnet USDC, inside rules a human sets.",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "setup": "node --env-file=.env setup.js",
+    "wallets": "node --env-file=.env create-wallets.js",
+    "balance": "node --env-file=.env check-balance.js",
+    "payout": "node --env-file=.env send-payout.js",
+    "agent": "node --env-file=.env agent.js",
+    "review": "node --env-file=.env agent.js review",
+    "export": "node --env-file=.env export-showcase.js"
+  },
+  "dependencies": {
+    "@circle-fin/developer-controlled-wallets": "^10.8.1"
+  }
+}

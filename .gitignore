@@ -1,0 +1,15 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+recovery_file_*.dat
+*.dat
+
+# Local data created when you run the scripts
+wallets.json
+ledger.json
+held.json
+showcase-data.json
+
+node_modules/
+.DS_Store
